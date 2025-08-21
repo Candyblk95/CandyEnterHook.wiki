@@ -28,7 +28,7 @@ end
 
 
 ## **Load:**
-`make sure it’s Always (no boxes ticked).`
+make sure it’s Always (no boxes ticked).
 
 ### **Result**
 
