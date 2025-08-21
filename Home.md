@@ -27,7 +27,8 @@ end
 `function() return not aura_env.visible end`
 
 
-## **Load: make sure it’s Always (no boxes ticked).**
+## **Load:**
+`make sure it’s Always (no boxes ticked).`
 
 ### **Result**
 
